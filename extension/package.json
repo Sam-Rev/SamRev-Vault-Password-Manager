@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  },
+  "name": "samrev-password-management-extension",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "esbuild src/pure.ts --bundle --format=esm --platform=node --outfile=dist-test/pure.mjs && node --test test/pure.test.mjs test/manifest.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

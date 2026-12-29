@@ -1,0 +1,56 @@
+# ---- Secrets and vault data: NEVER commit ----
+*.samrev
+vault.samrev
+*.samrev-backup
+*backup*.samrev
+recovery*.txt
+*recovery-code*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Extension private signing key lives here locally; NEVER commit it.
+# (The public "key" in extension/manifest.json is safe and intended.)
+.private/
+*.p12
+id_rsa*
+# Plaintext exports from other password managers
+bitwarden_export*.json
+*export*.csv
+passwords*.csv
+
+# ---- Rust ----
+target/
+**/target/
+Cargo.lock.orig
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+dist-test/
+.vite/
+*.tsbuildinfo
+
+# ---- Tauri generated ----
+desktop/src-tauri/gen/
+
+# ---- Release artifacts (publish via GitHub Releases, not git) ----
+releases/
+*.deb
+*.AppImage
+*.zip
+*.tar.gz
+SHA256SUMS
+/samrev-native-host
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Local scratch ----
+*.log
+tmp/

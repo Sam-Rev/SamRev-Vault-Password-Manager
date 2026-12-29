@@ -1,0 +1,50 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "SamRev Password Management"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "all_frames": false,
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; base-uri 'none'"
+  },
+  "description": "Local-only autofill for the SamRev desktop vault. No vault copy in the browser, no cloud, no telemetry.",
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "incognito": "not_allowed",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu5MdkYqSHzAIS2WNO3+3Ze1fGjYfdtp5TT+P2llQZsGhXZXdMCC5eLK8e6CCYpd9IQnaQYdOXsz0gjySTTDD6bMXpmHWk2L1PG4B0oTlVM7Or+zwYFnPULLKGC5JXeXI1OohmKaKNtxyl9iwBynAjltjcx2XwUrNqCtrnvF5/dw9NSm/iT3mleKJiQbcZYl8pDd3nUdvnUiPBunT2iJWmQQGIRb/gevQW1yneWZbwiGqfrS59V9tReEGfd0mlWbNrsh4eyhhV+vx1mjsBqlNYYH6+0Url8l3swSo2QCXixa0a0sBthE7QS9HGbT8lHkThDRfenQT9wc1j9B9fFOc+wIDAQAB",
+  "manifest_version": 3,
+  "minimum_chrome_version": "116",
+  "name": "SamRev Password Management",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "storage"
+  ],
+  "version": "1.0.0"
+}

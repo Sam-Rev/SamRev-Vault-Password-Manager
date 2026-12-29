@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SamRev Password Management</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="top">
+    <div class="logo" aria-hidden="true"><img src="icons/icon128.png" alt=""></div>
+    <div class="brand">SamRev</div>
+    <span id="sample-badge" class="sample" hidden>SAMPLE DATA</span>
+    <span id="status-dot" class="dot off" title="Desktop status"></span>
+  </header>
+  <div id="host-line" class="host-line" hidden></div>
+  <nav class="tabs" role="tablist">
+    <button id="tab-vault" class="on" role="tab">Vault</button>
+    <button id="tab-generator" role="tab">Generator</button>
+  </nav>
+  <main id="view"></main>
+  <footer class="foot">Local only · no cloud · no telemetry</footer>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>
